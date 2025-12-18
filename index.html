@@ -1,0 +1,60 @@
+<!--
+File: index.html
+Author: Fenil Patel
+Course: COMP 4610 - GUI Programming I
+Assignment: HW5 - Implementing a Bit of Scrabble
+
+Sources used/cited:
+- jQuery 1.12.4 CDN (for DOM manipulation and event handling):
+  https://code.jquery.com/jquery-1.12.4.min.js
+- jQuery UI 1.12.1 CDN (for draggable/droppable):
+  https://code.jquery.com/ui/1.12.1/jquery-ui.min.js
+  https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HW5 - Implementing a Bit of Scrabble</title>
+
+  <link rel="stylesheet" href="index.css">
+
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/smoothness/jquery-ui.css">
+  <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+
+  <script src="Scrabble_Pieces_AssociativeArray_Jesse.js"></script>
+
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+  <div id="page">
+    <h1>HW5 - Implementing a Bit of Scrabble</h1>
+
+    <div id="scoreRow">
+      <div class="scoreItem"><span class="label">Word:</span> <span id="wordText">—</span></div>
+      <div class="scoreItem"><span class="label">Score:</span> <span id="wordScore">0</span></div>
+      <div class="scoreItem"><span class="label">Total Score:</span> <span id="totalScore">0</span></div>
+      <div class="scoreItem"><span class="label">Remaining Tiles:</span> <span id="tilesRemaining">0</span></div>
+      <div class="scoreItem"><span class="label">Highest Score:</span> <span id="bestScore">—</span></div>
+    </div>
+
+    <div id="btnRow">
+      <button type="button" id="playWordBtn">Next Word</button>
+      <button type="button" id="restartBtn">Start Over</button>
+    </div>
+
+    <div id="messages"></div>
+
+    <div id="boardWrap">
+      <div id="boardRow"></div>
+    </div>
+
+    <div id="rackWrap">
+      <div id="rack"></div>
+    </div>
+  </div>
+</body>
+</html>

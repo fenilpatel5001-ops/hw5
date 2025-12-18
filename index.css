@@ -1,0 +1,101 @@
+/*
+File: index.css
+Author: Fenil Patel
+Course: COMP 4610 - GUI Programming I
+Assignment: HW5 - Implementing a Bit of Scrabble
+*/
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  margin: 0;
+}
+
+#page {
+  width: 980px;
+  margin: 18px auto;
+  padding: 0 10px 30px 10px;
+}
+
+h1 {
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+#scoreRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.scoreItem { font-size: 16px; }
+.label { font-weight: bold; }
+
+#btnRow { margin: 8px 0 8px 0; }
+#btnRow button {
+  width: 140px;
+  padding: 6px 10px;
+  margin-right: 10px;
+}
+
+#messages {
+  color: #b00020;
+  min-height: 18px;
+  margin: 8px 0 14px 0;
+}
+
+/* ===== BOARD (real image size) ===== */
+/* Scrabble_Board_OneLine.png is 1129 x 80 */
+#boardWrap { margin-top: 6px; }
+#boardRow {
+  width: 1129px;
+  height: 80px;
+  background-image: url("Scrabble_Board_OneLine.png");
+  background-size: 1129px 80px;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Invisible droppable squares overlayed on top of the board image */
+.square {
+  position: absolute;
+  top: 6px;
+  height: 68px;
+  background: transparent;
+}
+
+/* ===== RACK (real image size) ===== */
+/* scrabble-tile-holder-406774_640.png is 640 x 182 */
+#rackWrap { margin-top: 18px; }
+#rack {
+  width: 640px;
+  height: 182px;
+  background-image: url("scrabble-tile-holder-406774_640.png");
+  background-size: 640px 182px;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+/* Invisible droppable slots on top of the rack image */
+.rackSlot {
+  position: absolute;
+  top: 62px;
+  width: 60px;
+  height: 60px;
+  background: transparent;
+}
+
+/* Tile image itself. Absolute positioning lets us "snap" tiles inside drop zones. */
+img.tile {
+  width: 56px;
+  height: 56px;
+  cursor: move;
+  position: absolute;
+  top: 6px;
+  left: 6px;
+}
+
+/* Visual feedback while dragging over a valid drop target */
+.dropActive { outline: 3px solid #2b8a3e; }
